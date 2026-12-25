@@ -1,0 +1,6 @@
+{
+  "name": "VozGuía",
+  "description": "Controlador móvil accesible por voz, tacto y alto contraste diseñado para que personas ciegas o con baja visión operen su celular con autonomía.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
